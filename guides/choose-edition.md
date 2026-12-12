@@ -29,6 +29,6 @@ The purchase flow asks you to generate and download an Ed25519 recovery kit befo
 
 ## What to report before onboarding
 
-State the host/client, operating system, the step where progress stopped and the next capability needed. Do not send API keys, private paths, proprietary task content or ledger exports. The [pilot feedback form](../PILOT.md) is public. Paid support and download recovery should use the licensed offer's own support route.
+State the host/client, operating system, the step where progress stopped and the next capability needed. Do not send API keys, private paths, proprietary task content or ledger exports. Send it through the [support page](https://livingstack.steellantern.com/support.html). Paid support and download recovery should use the licensed offer's own support route.
 
 This is a product-fit guide, not a claim that the product prevents all hallucinations, creates independent agency, or guarantees savings. An honest failed evaluation is more useful than a passing check for the wrong task.

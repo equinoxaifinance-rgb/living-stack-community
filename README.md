@@ -1,14 +1,35 @@
-# Living Stack Community
+# Living Stack
 
-Buyer guides: [run a real proof loop](https://github.com/equinoxaifinance-rgb/living-stack-community/blob/main/guides/first-proof.md) · [choose the right edition](https://github.com/equinoxaifinance-rgb/living-stack-community/blob/main/guides/choose-edition.md).
+**Living Stack Complete Local ($19 once, no subscription): memory for your AI coding agent, kept on your own computer.**
 
-Living Stack Community is the free **seven-tool proof loop** for MCP-capable agents. It proves the core behavior before a buyer pays: open a scoped session, authorize a bounded action, record typed evidence, check a claim against the exact subject and outcome, and close the session with a tamper-evident local ledger.
+- New chats anywhere in your home folder can recall what you told them before.
+- Works in Claude Code and Codex, with one shared memory. (Codex: shown in live Codex CLI chats on Windows; the Codex desktop app is not tested yet.)
+- Install by pasting one sentence into Claude Code, then click Yes. No folder to pick.
+- Known kinds of passwords and keys are filtered out before anything is saved.
+- Small talk like "thanks" isn't saved.
+- Only your words become your rules. Claude's own replies never do.
+- Memory lives on your machine. Living Stack sends nothing over the internet to save or find your notes. The notes it gives your agent in a chat go to your AI provider with the rest of that chat.
+- Tested on Windows and Linux. macOS not tested yet.
 
-It does **not** include the paid implementation for durable memory, recovery checkpoints, portable signed traces, release-byte verification, adoption receipts, or multi-agent coordination.
+**Install Complete Local in one sentence.** After checkout, open Claude Code or Codex and paste:
 
-**Free, 7 tools, no account.** Need more? [Complete Local](https://livingstack.steellantern.com/#pricing) has 23 tools for $19 once ([compare editions](guides/choose-edition.md)).
+> Install Living Stack. The download is in my Downloads folder; follow the AGENT-INSTALL.md inside it.
 
-## Install
+A Yes/No box then asks you to switch it on: click Yes yourself (the agent is told never to answer it). Buy at <https://livingstack.steellantern.com/#pricing>; 23 tools, up to five installations.
+
+---
+
+## Living Stack Community (this repository, free)
+
+Living Stack Community is the free **seven-tool proof loop** for MCP-capable agents: open a scoped session, authorize a bounded action, record typed evidence, check a claim against the exact subject and outcome, and close the session with a tamper-evident local ledger.
+
+It does **not** include memory across chats or the other paid parts: recovery checkpoints, portable signed traces, release-byte verification, adoption receipts and multi-agent coordination. Those are in Complete Local.
+
+**Free, 7 tools, no account.** ([compare editions](guides/choose-edition.md))
+
+Buyer guides: [run a real proof loop](guides/first-proof.md) · [choose the right edition](guides/choose-edition.md).
+
+## Install Community
 
 Requires Node.js 22 or newer.
 
@@ -45,8 +66,6 @@ Want the exact commit we tested instead of the newest? The [start page](https://
 
 From a clone, the MCP command is `node /path/to/living-stack-community/server.mjs`.
 
-Want to help validate the product without buying it? Join the [five-user proof pilot](PILOT.md). Feedback is opt-in through a public GitHub issue; the Community runtime itself still makes no network calls.
-
 ## Included tools
 
 - `livingstack.status`
@@ -59,7 +78,7 @@ Want to help validate the product without buying it? Join the [five-user proof p
 
 ## Upgrade to Complete Local
 
-[Complete Local](https://livingstack.steellantern.com/#pricing) has 23 tools and adds the capabilities that turn the proof loop into an operating runtime: durable context memory, checkpoint recovery, Ed25519-signed portable traces, release verification, opt-in adoption receipts, and all multi-agent Team workflows.
+[Complete Local](https://livingstack.steellantern.com/#pricing) ($19 once) has 23 tools and adds one shared memory for Claude Code and Codex, checkpoint recovery, Ed25519-signed portable traces, release verification, opt-in adoption receipts, and multi-agent Team workflows for up to five installations.
 
 Community is not a time-limited trial. It is the permanent proof edition. Complete Local is the product for ongoing work.
 

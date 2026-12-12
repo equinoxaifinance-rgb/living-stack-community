@@ -6,6 +6,7 @@
 | Action authorization and outcome receipts | Yes | Yes |
 | Evidence-bound claim checks | Yes | Yes |
 | Local tamper-evident session ledger | Yes | Yes |
+| One shared memory for Claude Code and Codex, kept on your machine | No | Yes |
 | Durable context memory and retrieval | No | Yes |
 | Recovery checkpoints | No | Yes |
 | Signed portable trace export | No | Yes |
