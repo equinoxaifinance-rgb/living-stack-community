@@ -1,35 +1,14 @@
-# Living Stack
+# Living Stack Community MCP
 
-**Try the free Community proof loop.** Open a scoped session, record evidence from one action, and check a claim against it. [Run the walkthrough](guides/first-proof.md).
+**Looking for memory across chats? [Get Living Stack Free](https://livingstack.steellantern.com/free).** It recalls your 300 newest notes in Claude Code or Codex. Your standing rules stay available outside that limit, and older notes stay on your computer.
 
-**Living Stack Complete Local ($19 once, no subscription): memory for your AI coding agent, kept on your own computer.**
+**Want Claude Code and Codex to share one memory? [See Living Stack Complete Local](https://livingstack.steellantern.com/team).** It can recall older notes and adds checkpoints for resuming interrupted work, signed traces, and Team tools.
 
-- New chats anywhere in your home folder can recall what you told them before.
-- Works in Claude Code and Codex, with one shared memory. (Codex: shown in live Codex CLI chats on Windows; the Codex desktop app is not tested yet.)
-- Install by pasting one sentence into Claude Code, then say yes. No folder to pick.
-- Known kinds of passwords and keys are filtered out before anything is saved.
-- Small talk like "thanks" isn't saved.
-- Only your words become your rules. Claude's own replies never do.
-- Memory lives on your machine. Living Stack sends nothing over the internet to save or find your notes. The notes it gives your agent in a chat go to your AI provider with the rest of that chat.
-- Tested on Windows and Linux. macOS not tested yet.
+## Community MCP (this repository)
 
-**Install Complete Local in one sentence.** After checkout, open Claude Code or Codex and paste:
+Community is the free, open-source, seven-tool evidence workflow. Open a scoped session, authorize an action, record what happened, and check a claim against the evidence. Community stores its session ledger locally.
 
-> Install Living Stack. The download is in my Downloads folder; follow the AGENT-INSTALL.md inside it.
-
-A Yes/No box then asks you to switch it on: click Yes yourself (the agent is told never to answer it). No box where you are, such as a Claude Code cloud session? It shows a one-time 4-digit code instead: type `yes` and that code in the chat within 10 minutes. To switch it off later: `living-stack off`; to uninstall: `living-stack uninstall` (moves its program files aside, nothing deleted, memory kept). Buy at <https://livingstack.steellantern.com/#pricing>; 23 tools, up to five installations.
-
----
-
-## Living Stack Community (this repository, free)
-
-Living Stack Community is the free **seven-tool proof loop** for MCP-capable agents: open a scoped session, authorize a bounded action, record typed evidence, check a claim against the exact subject and outcome, and close the session with a tamper-evident local ledger.
-
-It does **not** include memory across chats or the other paid parts: recovery checkpoints, portable signed traces, release-byte verification, adoption receipts and multi-agent coordination. Those are in Complete Local.
-
-**Free, 7 tools, no account.** ([compare editions](guides/choose-edition.md))
-
-Buyer guides: [run a real proof loop](guides/first-proof.md) · [choose the right edition](guides/choose-edition.md).
+[Run the Community walkthrough](guides/first-proof.md) · [Compare the three editions](guides/choose-edition.md)
 
 ## Install Community
 
@@ -77,12 +56,6 @@ From a clone, the MCP command is `node /path/to/living-stack-community/server.mj
 - `livingstack.record_outcome`
 - `livingstack.check_claim`
 - `livingstack.session_close`
-
-## Upgrade to Complete Local
-
-[Complete Local](https://livingstack.steellantern.com/#pricing) ($19 once) has 23 tools and adds one shared memory for Claude Code and Codex, checkpoint recovery, Ed25519-signed portable traces, release verification, opt-in adoption receipts, and multi-agent Team workflows for up to five installations.
-
-Community is not a time-limited trial. It is the permanent proof edition. Complete Local is the product for ongoing work.
 
 ## Privacy and boundaries
 

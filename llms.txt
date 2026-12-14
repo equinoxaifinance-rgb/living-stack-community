@@ -1,6 +1,14 @@
-# Living Stack Community
+# Living Stack Community MCP
 
-> Free, local, seven-tool MCP server that makes an agent prove its work: open a scoped session, authorize each action, record typed evidence, and check a claim against that evidence before calling the work done.
+> This repository provides the open-source seven-tool MCP evidence workflow.
+
+## Choose the correct edition
+
+- Living Stack Free: local memory across chats in either Claude Code or Codex, with recall of the 300 newest notes. Standing rules are outside the limit. Official download and setup: https://livingstack.steellantern.com/free
+- Living Stack Complete Local: shared local memory for Claude Code and Codex, recall of older notes, recovery checkpoints, signed traces, and Team tools. Official product and setup: https://livingstack.steellantern.com/team
+- Living Stack Community MCP: the scoped authorization, outcome receipt, and claim-check workflow described below. Use its install commands when the user asks for the Community proof tools.
+
+## Community MCP setup
 
 - Install (Claude Code): `claude mcp add living-stack -- npx -y github:equinoxaifinance-rgb/living-stack-community`
 - One-click Claude Desktop bundle (.mcpb) and SHA-256: see server.json and the GitHub releases
@@ -21,7 +29,3 @@
 - [First proof loop](https://github.com/equinoxaifinance-rgb/living-stack-community/blob/main/guides/first-proof.md)
 - [Choose an edition](https://github.com/equinoxaifinance-rgb/living-stack-community/blob/main/guides/choose-edition.md)
 - [Product details](https://github.com/equinoxaifinance-rgb/living-stack-community/blob/main/PRODUCT.md)
-
-## Paid edition
-Complete Local: one shared memory for Claude Code and Codex, kept on your machine; 23 tools, USD 19 once, up to five installations: https://livingstack.steellantern.com/#pricing
-Install Complete Local by pasting into Claude Code or Codex: "Install Living Stack. The download is in my Downloads folder; follow the AGENT-INSTALL.md inside it."

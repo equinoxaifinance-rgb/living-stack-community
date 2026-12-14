@@ -1,10 +1,16 @@
-# Choose between a proof loop and durable task recovery
+# Choose a Living Stack edition
 
-Use the free Community edition when your job is to learn and exercise a bounded authorization → observed outcome → evidence-bound claim loop. It exposes seven tools and stores its ledger locally. It is not a durable context-memory service.
+| If you need… | Start here |
+| --- | --- |
+| Memory in new chats with Claude Code or Codex | [Living Stack Free](https://livingstack.steellantern.com/free) recalls the 300 newest notes in one coding agent. Standing rules stay available outside that limit. Older notes stay stored locally. |
+| Shared memory across Claude Code and Codex, recall of older notes, or recovery after an interruption | [Living Stack Complete Local](https://livingstack.steellantern.com/team) adds shared recall, checkpoints, signed traces, and Team tools. Use the official page for current installation, pricing, and terms. |
+| A hands-on example of an agent proving what it did | [Living Stack Community MCP](first-proof.md) runs a seven-tool evidence workflow. Try a scoped action, record the result, and check a claim against that result. |
 
-Use the [current product matrix](../PRODUCT.md) to compare the licensed Complete Local offer. Its additional jobs include durable context retrieval, recovery checkpoints, Ed25519-signed trace export, release-byte verification, opt-in adoption receipts and multi-agent coordination. The live [pricing page](https://livingstack.steellantern.com/#pricing) is the purchase destination; inspect its current license and fulfillment terms before buying.
+For the workflow tools in Community and Complete Local, see the [technical comparison](../PRODUCT.md).
 
 ## Test the job you actually need
+
+For single-agent memory, follow the Living Stack Free instructions above. Tell one coding agent a new project fact, then check whether a new chat in that same agent can recall it.
 
 For an evaluation, write down one task you lose time on: recovering a interrupted run, handing work to another agent, or proving which release bytes you tested. Complete the [Community proof loop](first-proof.md) first if you need to understand the evidence model. That proves only its seven-tool scope.
 
@@ -25,7 +31,7 @@ The current offer is $19 once for 23 tools, one private workspace and up to five
 
 The purchase flow asks you to generate and download an Ed25519 recovery kit before Stripe checkout. Keep the private recovery material yourself. After verified payment, follow the license and exact-hash package verification instructions, install locally, and test the specific recovery or handoff you need. Do not upload keys, private task content or ledgers in public feedback.
 
-[Compare Complete Local and inspect the purchase terms](https://livingstack.steellantern.com/#pricing). If the free proof loop already solves your job, no purchase is needed.
+[Compare Complete Local and inspect the purchase terms](https://livingstack.steellantern.com/team). If the free proof loop already solves your job, no purchase is needed.
 
 ## What to report before onboarding
 
