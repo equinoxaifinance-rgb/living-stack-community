@@ -1,5 +1,7 @@
 # Living Stack
 
+**Try the free Community proof loop.** Open a scoped session, record evidence from one action, and check a claim against it. [Run the walkthrough](guides/first-proof.md).
+
 **Living Stack Complete Local ($19 once, no subscription): memory for your AI coding agent, kept on your own computer.**
 
 - New chats anywhere in your home folder can recall what you told them before.
