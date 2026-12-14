@@ -4,7 +4,7 @@
 
 - New chats anywhere in your home folder can recall what you told them before.
 - Works in Claude Code and Codex, with one shared memory. (Codex: shown in live Codex CLI chats on Windows; the Codex desktop app is not tested yet.)
-- Install by pasting one sentence into Claude Code, then click Yes. No folder to pick.
+- Install by pasting one sentence into Claude Code, then say yes. No folder to pick.
 - Known kinds of passwords and keys are filtered out before anything is saved.
 - Small talk like "thanks" isn't saved.
 - Only your words become your rules. Claude's own replies never do.
@@ -15,7 +15,7 @@
 
 > Install Living Stack. The download is in my Downloads folder; follow the AGENT-INSTALL.md inside it.
 
-A Yes/No box then asks you to switch it on: click Yes yourself (the agent is told never to answer it). Buy at <https://livingstack.steellantern.com/#pricing>; 23 tools, up to five installations.
+A Yes/No box then asks you to switch it on: click Yes yourself (the agent is told never to answer it). No box where you are, such as a Claude Code cloud session? It shows a one-time 4-digit code instead: type `yes` and that code in the chat within 10 minutes. To switch it off later: `living-stack off`; to uninstall: `living-stack uninstall` (moves its program files aside, nothing deleted, memory kept). Buy at <https://livingstack.steellantern.com/#pricing>; 23 tools, up to five installations.
 
 ---
 
